@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Note</title>
+
+  <!-- Pixel Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ⭐ XP Description (Static) -->
+<div class="xp-static-description">XP: Track your progress!</div>
+
+<!-- ⭐ XP HUD -->
+<div class="xp-hud">
+  <div id="levelTitle">Dreamer</div>
+  <div class="xp-bar">
+    <div id="xpFill"></div>
+  </div>
+</div>
+
+   <div class="theme-panel">
+  <button onclick="setBg('pink')">🌸</button>
+  <button onclick="setBg('night')">🌙</button>
+  <button onclick="setBg('sky')">☁️</button>
+  <button onclick="setBg('green')">🌿</button>
+</div>
+
+  <div class="app">
+    <h1> N O T E S </h1>
+    <!-- ⭐ XP / LEVEL -->
+
+
+
+    <!-- 🍅 Pomodoro -->
+    <div class="timer">
+      <div id="time">25:00</div>
+      <div class="timer-buttons">
+        <button onclick="startTimer()">START</button>
+        <button onclick="pauseTimer()">PAUSE</button>
+        <button onclick="resetTimer()">RESET</button>
+      </div>
+    </div>
+
+    <!-- Notes -->
+    <textarea id="noteInput" placeholder="start grinding..."></textarea>
+    <button onclick="addNote()">+ SAVE</button>
+<div id="notesContainer"></div>
+
+<!-- ⏱️ TIME TRACKING -->
+<div class="time-box">
+  <div>Total Focus Time</div>
+  <div id="focusTime">0 min</div>
+</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
